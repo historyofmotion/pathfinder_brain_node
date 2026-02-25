@@ -1,0 +1,40 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Tiptap Editor Styles */
+.tiptap {
+  outline: none;
+  min-height: 60px;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 4px;
+  cursor: text;
+}
+
+.tiptap p {
+  margin: 0;
+  cursor: text;
+}
+
+.tiptap strong {
+  font-weight: bold;
+}
+
+.tiptap a {
+  color: #2563eb;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.tiptap a:hover {
+  color: #1d4ed8;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: #9ca3af;
+  pointer-events: none;
+  height: 0;
+  float: left;
+}
